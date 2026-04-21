@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.89,
+  "features": [
+    "recency_score",
+    "frequency_score",
+    "size_bucket"
+  ]
+}

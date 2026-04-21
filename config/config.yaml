@@ -1,0 +1,17 @@
+data:
+  raw_path: "data/raw/logs.json"
+  processed_path: "data/processed/features.csv"
+  metrics_path: "data/processed/metrics.json"
+
+model:
+  path: "models_artifacts/model.pkl"
+  scaler_path: "models_artifacts/scaler.pkl"
+  metadata_path: "models_artifacts/metadata.json"
+
+storage:
+  hot_path: "storage/hot/"
+  cold_path: "storage/cold/"
+  use_aws: false            
+
+thresholds:
+  hot_confidence: 0.6       

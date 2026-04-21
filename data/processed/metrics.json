@@ -1,0 +1,28 @@
+{
+  "total": 3,
+  "HOT": 2,
+  "COLD": 1,
+  "predictions": [
+    {
+      "file_id": "f001",
+      "tier": "HOT",
+      "confidence": 0.9704,
+      "latency_s": 1.5836,
+      "timestamp": "2026-04-21T18:23:45.592118"
+    },
+    {
+      "file_id": "f001",
+      "tier": "HOT",
+      "confidence": 0.6555,
+      "latency_s": 0.0005,
+      "timestamp": "2026-04-21T18:24:34.209035"
+    },
+    {
+      "file_id": "f001",
+      "tier": "COLD",
+      "confidence": 0.98,
+      "latency_s": 0.0006,
+      "timestamp": "2026-04-21T18:24:52.735202"
+    }
+  ]
+}
